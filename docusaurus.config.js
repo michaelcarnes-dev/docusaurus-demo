@@ -14,7 +14,7 @@ const projectName = 'docusaurus-demo';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Docs Demo',
+  title: 'Docusaurus Demo',
   tagline: 'A basic Docusaurus site deployed to GitHub Pages',
   favicon: 'img/favicon.svg',
 
@@ -52,7 +52,7 @@ const config = {
           path: 'changelog',
           routeBasePath: 'changelog',
           blogTitle: 'Changelog',
-          blogDescription: 'Release notes and notable changes to Docs Demo',
+          blogDescription: 'Release notes and notable changes to Docusaurus Demo',
           blogSidebarTitle: 'All releases',
           blogSidebarCount: 'ALL',
           // Oldest entries first (Docusaurus defaults to 'descending').
@@ -90,9 +90,9 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       navbar: {
-        title: 'Docs Demo',
+        title: 'Docusaurus Demo',
         logo: {
-          alt: 'Docs Demo Logo',
+          alt: 'Docusaurus Demo Logo',
           src: 'img/logo.svg',
         },
         items: [
@@ -136,7 +136,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Docs Demo. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Docusaurus Demo. Built with Docusaurus.`,
       },
       prism: {
         theme: lightTheme,

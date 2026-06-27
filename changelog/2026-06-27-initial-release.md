@@ -4,7 +4,7 @@ title: Initial release
 tags: [release]
 ---
 
-The first release of **Docs Demo** is live.
+The first release of **Docusaurus Demo** is live.
 
 <!-- truncate -->
 

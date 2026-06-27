@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Introduction
 
-Welcome to **Docs Demo** — a minimal [Docusaurus](https://docusaurus.io/) site
+Welcome to **Docusaurus Demo** — a minimal [Docusaurus](https://docusaurus.io/) site
 that is built and deployed to **GitHub Pages** with **GitHub Actions**.
 
 ## What's inside
