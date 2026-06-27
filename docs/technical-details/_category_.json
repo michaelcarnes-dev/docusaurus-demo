@@ -1,0 +1,9 @@
+{
+  "label": "Technical Details",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "title": "Technical Details",
+    "description": "How this repository is built, configured, and deployed — the stack, the single source of truth in docusaurus.config.js, how content maps to routes, and the CI/CD pipeline."
+  }
+}
